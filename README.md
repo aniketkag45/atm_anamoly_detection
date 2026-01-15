@@ -215,15 +215,15 @@ If you use this work in your research, please cite:
 ```bibtex
 @misc{atm-activity-recognition,
   title={ATM Activity Recognition System},
-  author={Your Name},
-  year={2024},
-  url={https://github.com/yourusername/atm-activity-recognition}
+  author={Aniket Kag},
+  year={2025},
+  url={https://github.com/aniketkag45/atm_anamoly_detection}
 }
 ```
 
 ## Contact
 
 For questions or collaboration opportunities, please reach out:
-- Email: your.email@example.com
-- LinkedIn: [Your Profile]
-- GitHub: [@yourusername]
+- Email: aniketkagsirvi@gmail.com
+- LinkedIn: aniket-kag-13a3973956
+- GitHub: [@aniketkag45]
