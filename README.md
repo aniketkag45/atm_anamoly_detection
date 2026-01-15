@@ -225,5 +225,5 @@ If you use this work in your research, please cite:
 
 For questions or collaboration opportunities, please reach out:
 - Email: aniketkagsirvi@gmail.com
-- LinkedIn: aniket-kag-13a3973956
+- LinkedIn: [aniket-kag-13a3973956](https://www.linkedin.com/in/aniket-kag-13a397395?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 - GitHub: [@aniketkag45]
